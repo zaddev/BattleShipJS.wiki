@@ -5,11 +5,11 @@ Hieronder bevinden zich alle events waar BattleShipJS mee werkt. Deze zijn gesor
 ***
 
 
-* getSchepen()
-* setSchepen()
-* turn()
-* wait()
-* setShoot()
-* won()
-* lose()
+* [getSchepen()](https://github.com/zaddev/BattleShipJS/wiki/getSchepen())
+* [setSchepen()](https://github.com/zaddev/BattleShipJS/wiki/setSchepen())
+* [turn()](https://github.com/zaddev/BattleShipJS/wiki/turn())
+* [wait()](https://github.com/zaddev/BattleShipJS/wiki/wait())
+* [setShoot()](https://github.com/zaddev/BattleShipJS/wiki/setShoot())
+* [won()](https://github.com/zaddev/BattleShipJS/wiki/won())
+* [lose()](https://github.com/zaddev/BattleShipJS/wiki/lose())
 
