@@ -9,13 +9,32 @@ U ontvangt een Array van 2 waardes.
 
 Hieronder een klein voorbeeld hoe de array opgebouwd kan zijn:
 
-`[
+
+
+```
 [
-{afmeting: 5 naam: "vliegdekschip" position: 0 x: 0 y: 0},
-{afmeting: 4 naam: "slagschip" position: 0 x: 0 y: 0}
-],
-{width: 10, height: 10}
-]`
+    [
+        {
+            afmeting: 5,
+            naam: "vliegdekschip",
+            position: 0,
+            x: 0,
+            y: 0
+        },
+        {
+            afmeting: 4,
+            naam: "slagschip",
+            position: 0,
+            x: 0,
+            y: 0
+        }
+    ],
+    {
+        width: 10,
+        height: 10
+    }
+]
+```
 
 * Hierin is afmeting de grootte van het schip
 * de naam de naam van het schip
