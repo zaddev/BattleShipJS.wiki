@@ -12,4 +12,5 @@ Hieronder bevinden zich alle events waar BattleShipJS mee werkt. Deze zijn gesor
 * [setShoot()](https://github.com/zaddev/BattleShipJS/wiki/setShoot())
 * [won()](https://github.com/zaddev/BattleShipJS/wiki/won())
 * [lose()](https://github.com/zaddev/BattleShipJS/wiki/lose())
+* [disconnect()](https://github.com/zaddev/BattleShipJS/wiki/disconnect())
 
