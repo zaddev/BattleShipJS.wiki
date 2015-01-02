@@ -1,6 +1,6 @@
 # Welkom op de BattleShipJS wiki!
 
-Hieronder bevinden zich alle events waar BattleShipJS mee werkt. Deze zijn gesorteerd op het verloop van het spel.
+Hieronder bevinden zich alle Socket.IO events waar BattleShipJS mee werkt. Deze zijn gesorteerd op het verloop van het spel.
 
 ***
 
